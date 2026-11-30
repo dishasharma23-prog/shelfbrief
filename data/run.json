@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-23T13:06:30+00:00",
+ "generated_at": "2026-11-30T14:01:00+00:00",
  "sample": false,
  "sites_checked": 10,
  "sites_ok": 10,
  "sites_skipped": [],
  "rate_limited": [],
- "catalog_products": 2752,
+ "catalog_products": 2796,
  "pages_parsed": 400,
- "clean_products": 2579,
- "briefs": 39,
+ "clean_products": 2615,
+ "briefs": 38,
  "requests": 436,
  "cache_hits": 0,
  "retries": 0
