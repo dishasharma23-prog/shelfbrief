@@ -1,73 +1,262 @@
 [
  {
   "product": {
-   "brand": "The Derma Co",
-   "title": "1% Hyaluronic Sunscreen Aqua Gel In Vivo Tested (ISO 24444:2019 Certified, CTRI/2025/02/080287), UVA: 39.984 (PA++++) (PPD 39) with SPF 50 & PA++++ , Dewy Finish for All Skin Types- 50g",
-   "category": "Sunscreen",
-   "url": "https://thedermaco.com/products/1-hyaluronic-sunscreen-aqua-gel",
-   "price_inr": 499.0,
-   "mrp_inr": 499.0,
+   "brand": "mCaffeine",
+   "title": "Coffee Body Scrub - 100 g",
+   "category": "Body Care",
+   "url": "https://www.mcaffeine.com/products/naked-raw-coffee-body-scrub-with-coconut",
+   "price_inr": 449.0,
+   "mrp_inr": 449.0,
    "discount_pct": 0.0,
-   "size": 50.0,
+   "size": 100.0,
    "size_unit": "g",
-   "price_position": "Mid",
+   "price_position": "Premium",
    "ingredients": [
-    "Niacinamide",
-    "Hyaluronic Acid"
+    "Caffeine"
    ],
    "benefits": [
-    "Sun Protection",
-    "Oil Control",
     "Hydration",
-    "Anti-Ageing",
     "Pigmentation & Dark Spots",
-    "Long-Lasting"
+    "Brightening",
+    "Acne & Blemishes",
+    "Oil Control",
+    "Anti-Ageing",
+    "Barrier Repair"
    ],
-   "free_from": [],
+   "free_from": [
+    "Paraben-Free",
+    "Vegan",
+    "Cruelty-Free"
+   ],
    "strengths": [
-    "1% Hyaluronic Acid"
+    "00% Caffeine"
    ],
-   "spf": 50.0,
-   "hours": [
-    24,
-    12
-   ],
-   "rating": 4.9,
-   "review_count": 974.0
+   "spf": null,
+   "hours": [],
+   "rating": 4.81,
+   "review_count": 4009.0
   },
-  "one_liner": "The Derma Co's ₹499 (50 g) 1% Hyaluronic Acid sunscreen for daily sun protection, mid-priced for its category.",
+  "one_liner": "mCaffeine's ₹449 (100 g) 00% Caffeine body care for hydration, premium-priced for its category.",
   "audience": [
-   "Daily commuters and outdoor-heavy routines",
-   "Oily-skin users in humid cities",
-   "Dry or dehydrated skin, long hours in air-conditioning"
+   "Dry or dehydrated skin, long hours in air-conditioning",
+   "People dealing with tanning, dark spots or uneven tone",
+   "Skincare beginners after an even, glowing look"
   ],
   "creator_niches": [
-   "Skincare educators",
-   "Travel & outdoor creators",
-   "Fitness creators"
+   "Lifestyle vloggers",
+   "Self-care creators",
+   "ASMR creators"
   ],
   "hooks": [
-   "1% Hyaluronic Acid, every day for four weeks. Here's my honest diary.",
-   "Does this SPF 50 pass the white-cast test? Let's find out outdoors.",
-   "What Niacinamide actually does, in 30 seconds."
+   "00% Caffeine, every day for four weeks. Here's my honest diary.",
+   "What Caffeine actually does, in 30 seconds.",
+   "4,009 people rated this 4.8/5. I tried it to see why."
   ],
   "formats": [
-   "White-cast and finish test across skin tones",
-   "Midday reapplication over makeup",
-   "Full commute-day wear test"
+   "Shower routine ASMR",
+   "Texture and scent first impressions",
+   "Weekly self-care reset"
   ],
   "proof_points": [
-   "1% Hyaluronic Acid",
-   "SPF 50",
-   "Niacinamide",
-   "24-hour claim on the product page",
-   "Rated 4.9/5 from 974 reviews on the brand site"
+   "00% Caffeine",
+   "Paraben-Free",
+   "Vegan",
+   "Cruelty-Free",
+   "Rated 4.8/5 from 4,009 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
    "Only use the proof points listed here; they are the claims printed on the product page.",
-   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
-   "Show a realistic amount and mention reapplying through the day."
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "mCaffeine",
+   "title": "Choco Body Butter - 250g",
+   "category": "Body Care",
+   "url": "https://www.mcaffeine.com/products/naked-and-rich-choco-body-butter-with-caramel",
+   "price_inr": 645.0,
+   "mrp_inr": 645.0,
+   "discount_pct": 0.0,
+   "size": 250.0,
+   "size_unit": "g",
+   "price_position": "Mid",
+   "ingredients": [
+    "Caffeine"
+   ],
+   "benefits": [
+    "Hydration",
+    "Brightening",
+    "Acne & Blemishes",
+    "Oil Control",
+    "Barrier Repair",
+    "Long-Lasting"
+   ],
+   "free_from": [
+    "Paraben-Free"
+   ],
+   "strengths": [],
+   "spf": null,
+   "hours": [
+    72
+   ],
+   "rating": 4.74,
+   "review_count": 1881.0
+  },
+  "one_liner": "mCaffeine's ₹645 (250 g) Caffeine body care for hydration, mid-priced for its category.",
+  "audience": [
+   "Dry or dehydrated skin, long hours in air-conditioning",
+   "Skincare beginners after an even, glowing look",
+   "Teens and 20-somethings with oily, acne-prone skin"
+  ],
+  "creator_niches": [
+   "Lifestyle vloggers",
+   "Self-care creators",
+   "ASMR creators"
+  ],
+  "hooks": [
+   "What Caffeine actually does, in 30 seconds.",
+   "1,881 people rated this 4.7/5. I tried it to see why.",
+   "Paraben-Free and still effective? My honest take."
+  ],
+  "formats": [
+   "Shower routine ASMR",
+   "Texture and scent first impressions",
+   "Weekly self-care reset"
+  ],
+  "proof_points": [
+   "Caffeine",
+   "Paraben-Free",
+   "72-hour claim on the product page",
+   "Rated 4.7/5 from 1,881 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "mCaffeine",
+   "title": "Sweet Escape Perfume Body Lotion - 300ml",
+   "category": "Fragrance",
+   "url": "https://www.mcaffeine.com/products/sweet-escape-perfume-body-lotion",
+   "price_inr": 499.0,
+   "mrp_inr": 499.0,
+   "discount_pct": 0.0,
+   "size": 300.0,
+   "size_unit": "ml",
+   "price_position": "Value",
+   "ingredients": [
+    "Niacinamide",
+    "Caffeine"
+   ],
+   "benefits": [
+    "Hydration",
+    "Brightening",
+    "Dandruff",
+    "Barrier Repair",
+    "Long-Lasting"
+   ],
+   "free_from": [],
+   "strengths": [],
+   "spf": null,
+   "hours": [],
+   "rating": 4.63,
+   "review_count": 2168.0
+  },
+  "one_liner": "mCaffeine's ₹499 (300 ml) Niacinamide body lotion for hydration, value-priced for its category.",
+  "audience": [
+   "Young professionals building a signature scent",
+   "Festive and gifting shoppers"
+  ],
+  "creator_niches": [
+   "Fragrance reviewers",
+   "Fashion & lifestyle creators"
+  ],
+  "hooks": [
+   "What Niacinamide actually does, in 30 seconds.",
+   "2,168 people rated this 4.6/5. I tried it to see why."
+  ],
+  "formats": [
+   "Describe the scent before showing the bottle",
+   "Longevity check across a day",
+   "Occasion pairing"
+  ],
+  "proof_points": [
+   "Niacinamide",
+   "Caffeine",
+   "Rated 4.6/5 from 2,168 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "mCaffeine",
+   "title": "Summer Breeze Perfume Body Lotion - 300ml",
+   "category": "Fragrance",
+   "url": "https://www.mcaffeine.com/products/summer-breeze-perfume-body-lotion",
+   "price_inr": 499.0,
+   "mrp_inr": 499.0,
+   "discount_pct": 0.0,
+   "size": 300.0,
+   "size_unit": "ml",
+   "price_position": "Value",
+   "ingredients": [
+    "Niacinamide",
+    "Caffeine"
+   ],
+   "benefits": [
+    "Hydration",
+    "Brightening",
+    "Anti-Ageing",
+    "Dandruff",
+    "Barrier Repair",
+    "Long-Lasting"
+   ],
+   "free_from": [],
+   "strengths": [],
+   "spf": null,
+   "hours": [],
+   "rating": 4.7,
+   "review_count": 1873.0
+  },
+  "one_liner": "mCaffeine's ₹499 (300 ml) Niacinamide body lotion for hydration, value-priced for its category.",
+  "audience": [
+   "Young professionals building a signature scent",
+   "Festive and gifting shoppers"
+  ],
+  "creator_niches": [
+   "Fragrance reviewers",
+   "Fashion & lifestyle creators"
+  ],
+  "hooks": [
+   "What Niacinamide actually does, in 30 seconds.",
+   "1,873 people rated this 4.7/5. I tried it to see why."
+  ],
+  "formats": [
+   "Describe the scent before showing the bottle",
+   "Longevity check across a day",
+   "Occasion pairing"
+  ],
+  "proof_points": [
+   "Niacinamide",
+   "Caffeine",
+   "Rated 4.7/5 from 1,873 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
   ],
   "written_by": "rules"
  },
@@ -98,7 +287,7 @@
    "spf": null,
    "hours": [],
    "rating": 4.9,
-   "review_count": 608.0
+   "review_count": 605.0
   },
   "one_liner": "The Derma Co's ₹549 2% Kojic Acid cream for dark spots and uneven tone.",
   "audience": [
@@ -113,7 +302,7 @@
   "hooks": [
    "2% Kojic Acid, every day for four weeks. Here's my honest diary.",
    "What Vitamin C actually does, in 30 seconds.",
-   "608 people rated this 4.9/5. I tried it to see why."
+   "605 people rated this 4.9/5. I tried it to see why."
   ],
   "formats": [
    "Texture swatch with an absorption timer",
@@ -123,78 +312,13 @@
   "proof_points": [
    "2% Kojic Acid",
    "Vitamin C",
-   "Rated 4.9/5 from 608 reviews on the brand site"
+   "Rated 4.9/5 from 605 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
    "Only use the proof points listed here; they are the claims printed on the product page.",
    "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
    "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "Deconstruct",
-   "title": "10% Vitamin C Serum for Glowing Skin with Liposomal Technology | Clinically Tested",
-   "category": "Serum & Face Oil",
-   "url": "https://thedeconstruct.in/products/vitamin-c-and-ferulic-acid-serum",
-   "price_inr": 349.0,
-   "mrp_inr": 349.0,
-   "discount_pct": 0.0,
-   "size": 10.0,
-   "size_unit": "ml",
-   "price_position": "Premium",
-   "ingredients": [
-    "Vitamin C",
-    "Centella / Cica"
-   ],
-   "benefits": [
-    "Brightening",
-    "Pigmentation & Dark Spots",
-    "Hydration",
-    "Barrier Repair"
-   ],
-   "free_from": [],
-   "strengths": [
-    "10% Vitamin C",
-    "0.5% Centella / Cica"
-   ],
-   "spf": null,
-   "hours": [],
-   "rating": 4.35,
-   "review_count": 1357.0
-  },
-  "one_liner": "Deconstruct's ₹349 (10 ml) 10% Vitamin C serum for a brighter glow, premium-priced for its category.",
-  "audience": [
-   "Skincare beginners after an even, glowing look",
-   "People dealing with tanning, dark spots or uneven tone",
-   "Dry or dehydrated skin, long hours in air-conditioning"
-  ],
-  "creator_niches": [
-   "Ingredient-explainer skinfluencers",
-   "Dermatologist creators",
-   "Routine-diary creators"
-  ],
-  "hooks": [
-   "10% Vitamin C, every day for four weeks. Here's my honest diary.",
-   "What Vitamin C actually does, in 30 seconds.",
-   "1,357 people rated this 4.3/5. I tried it to see why."
-  ],
-  "formats": [
-   "28-day routine diary, same light and angle each week",
-   "30-second ingredient explainer",
-   "Where it goes in an AM/PM layering routine"
-  ],
-  "proof_points": [
-   "10% Vitamin C",
-   "0.5% Centella / Cica",
-   "Rated 4.3/5 from 1,357 reviews on the brand site"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page.",
-   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
   ],
   "written_by": "rules"
  },
@@ -230,7 +354,7 @@
    "spf": null,
    "hours": [],
    "rating": 4.9,
-   "review_count": 556.0
+   "review_count": 555.0
   },
   "one_liner": "The Derma Co's ₹349 (100 ml) 3% AHA face wash for a brighter glow, mid-priced for its category.",
   "audience": [
@@ -246,7 +370,7 @@
   "hooks": [
    "3% AHA, every day for four weeks. Here's my honest diary.",
    "What Niacinamide actually does, in 30 seconds.",
-   "556 people rated this 4.9/5. I tried it to see why."
+   "555 people rated this 4.9/5. I tried it to see why."
   ],
   "formats": [
    "Texture close-up and after-wash skin feel",
@@ -258,13 +382,72 @@
    "3% Salicylic Acid",
    "Niacinamide",
    "Glycolic Acid",
-   "Rated 4.9/5 from 556 reviews on the brand site"
+   "Rated 4.9/5 from 555 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
    "Only use the proof points listed here; they are the claims printed on the product page.",
    "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
    "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "SUGAR Cosmetics",
+   "title": "Bling Leader Illuminating Moisturizer",
+   "category": "Moisturiser",
+   "url": "https://in.sugarcosmetics.com/products/bling-leader-illuminating-moisturizer",
+   "price_inr": 699.0,
+   "mrp_inr": 699.0,
+   "discount_pct": 0.0,
+   "size": null,
+   "size_unit": null,
+   "price_position": null,
+   "ingredients": [],
+   "benefits": [
+    "Brightening",
+    "Hydration",
+    "Oil Control",
+    "Sun Protection",
+    "Long-Lasting"
+   ],
+   "free_from": [],
+   "strengths": [],
+   "spf": null,
+   "hours": [
+    5
+   ],
+   "rating": 4.43,
+   "review_count": 1039.0
+  },
+  "one_liner": "SUGAR Cosmetics' ₹699 moisturizer for a brighter glow.",
+  "audience": [
+   "Skincare beginners after an even, glowing look",
+   "Dry or dehydrated skin, long hours in air-conditioning",
+   "Oily-skin users in humid cities"
+  ],
+  "creator_niches": [
+   "Skincare educators",
+   "Minimal-routine creators",
+   "Makeup artists (prep step)"
+  ],
+  "hooks": [
+   "1,039 people rated this 4.4/5. I tried it to see why.",
+   "The moisturiser I'd hand a friend who's just starting out."
+  ],
+  "formats": [
+   "Texture swatch with an absorption timer",
+   "Under-makeup wear test",
+   "Night routine reel"
+  ],
+  "proof_points": [
+   "5-hour claim on the product page",
+   "Rated 4.4/5 from 1,039 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page."
   ],
   "written_by": "rules"
  },
@@ -297,7 +480,7 @@
    "spf": null,
    "hours": [],
    "rating": 4.9,
-   "review_count": 526.0
+   "review_count": 525.0
   },
   "one_liner": "The Derma Co's ₹899 (20 ml) 20% Vitamin C serum for a brighter glow, premium-priced for its category.",
   "audience": [
@@ -313,7 +496,7 @@
   "hooks": [
    "20% Vitamin C, every day for four weeks. Here's my honest diary.",
    "What Vitamin C actually does, in 30 seconds.",
-   "526 people rated this 4.9/5. I tried it to see why."
+   "525 people rated this 4.9/5. I tried it to see why."
   ],
   "formats": [
    "28-day routine diary, same light and angle each week",
@@ -323,7 +506,7 @@
   "proof_points": [
    "20% Vitamin C",
    "Hyaluronic Acid",
-   "Rated 4.9/5 from 526 reviews on the brand site"
+   "Rated 4.9/5 from 525 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
@@ -334,55 +517,123 @@
  },
  {
   "product": {
-   "brand": "Foxtale",
-   "title": "Rapid Spot Reduction Drops",
-   "category": "Other",
-   "url": "https://www.foxtale.in/products/hyperpigmentation-serum-with-tranexamic-acid",
-   "price_inr": 595.0,
-   "mrp_inr": 595.0,
+   "brand": "The Derma Co",
+   "title": "2% Salicylic Acid Face Serum for Active Acne - 30ml",
+   "category": "Serum & Face Oil",
+   "url": "https://thedermaco.com/products/2-salicylic-acid-serum",
+   "price_inr": 549.0,
+   "mrp_inr": 549.0,
    "discount_pct": 0.0,
-   "size": null,
-   "size_unit": null,
-   "price_position": null,
+   "size": 30.0,
+   "size_unit": "ml",
+   "price_position": "Mid",
    "ingredients": [
-    "Hyaluronic Acid"
+    "Salicylic Acid"
    ],
    "benefits": [
-    "Brightening",
-    "Oil Control",
-    "Hydration",
-    "Pigmentation & Dark Spots",
+    "Acne & Blemishes",
     "Barrier Repair"
    ],
    "free_from": [],
-   "strengths": [],
+   "strengths": [
+    "2% Salicylic Acid"
+   ],
    "spf": null,
    "hours": [],
-   "rating": 4.8,
-   "review_count": 485.0
+   "rating": 4.9,
+   "review_count": 772.0
   },
-  "one_liner": "Foxtale's ₹595 Hyaluronic Acid other for a brighter glow.",
+  "one_liner": "The Derma Co's ₹549 (30 ml) 2% Salicylic Acid serum for acne-prone skin, mid-priced for its category.",
+  "audience": [
+   "Teens and 20-somethings with oily, acne-prone skin",
+   "Sensitive or over-exfoliated skin"
+  ],
+  "creator_niches": [
+   "Ingredient-explainer skinfluencers",
+   "Dermatologist creators",
+   "Routine-diary creators"
+  ],
+  "hooks": [
+   "2% Salicylic Acid, every day for four weeks. Here's my honest diary.",
+   "What Salicylic Acid actually does, in 30 seconds.",
+   "772 people rated this 4.9/5. I tried it to see why."
+  ],
+  "formats": [
+   "28-day routine diary, same light and angle each week",
+   "30-second ingredient explainer",
+   "Where it goes in an AM/PM layering routine"
+  ],
+  "proof_points": [
+   "2% Salicylic Acid",
+   "Rated 4.9/5 from 772 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
+   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "SUGAR Cosmetics",
+   "title": "All Set To Go Banana Face Powder",
+   "category": "Eye & Lip Care",
+   "url": "https://in.sugarcosmetics.com/products/all-set-to-go-banana-powder",
+   "price_inr": 532.0,
+   "mrp_inr": 649.0,
+   "discount_pct": 18.0,
+   "size": null,
+   "size_unit": null,
+   "price_position": null,
+   "ingredients": [],
+   "benefits": [
+    "Brightening",
+    "Oil Control",
+    "Pigmentation & Dark Spots",
+    "Hydration",
+    "Anti-Ageing",
+    "Dandruff",
+    "Long-Lasting"
+   ],
+   "free_from": [
+    "Paraben-Free",
+    "Vegan",
+    "Cruelty-Free"
+   ],
+   "strengths": [],
+   "spf": null,
+   "hours": [
+    8
+   ],
+   "rating": 4.13,
+   "review_count": 1166.0
+  },
+  "one_liner": "SUGAR Cosmetics' ₹532 eye & lip care for a brighter glow.",
   "audience": [
    "Skincare beginners after an even, glowing look",
    "Oily-skin users in humid cities",
-   "Dry or dehydrated skin, long hours in air-conditioning"
+   "People dealing with tanning, dark spots or uneven tone"
   ],
   "creator_niches": [
-   "Lifestyle creators",
-   "Honest-review creators"
+   "Skincare educators",
+   "Work-from-home lifestyle creators"
   ],
   "hooks": [
-   "What Hyaluronic Acid actually does, in 30 seconds.",
-   "485 people rated this 4.8/5. I tried it to see why."
+   "1,166 people rated this 4.1/5. I tried it to see why.",
+   "Paraben-Free and still effective? My honest take."
   ],
   "formats": [
-   "Honest first impressions",
-   "Routine integration",
-   "Day-in-the-life"
+   "Night routine close-up",
+   "Week-long check-in"
   ],
   "proof_points": [
-   "Hyaluronic Acid",
-   "Rated 4.8/5 from 485 reviews on the brand site"
+   "Paraben-Free",
+   "Vegan",
+   "Cruelty-Free",
+   "8-hour claim on the product page",
+   "Rated 4.1/5 from 1,166 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
@@ -522,12 +773,80 @@
  {
   "product": {
    "brand": "Deconstruct",
+   "title": "Salicylic Acid Oil Control Face Wash | 2% Salicylic acid + 1.5% Niacinamide",
+   "category": "Face Wash",
+   "url": "https://thedeconstruct.in/products/salicylic-acid-face-wash",
+   "price_inr": 224.0,
+   "mrp_inr": 299.0,
+   "discount_pct": 25.1,
+   "size": 100.0,
+   "size_unit": "g",
+   "price_position": "Value",
+   "ingredients": [
+    "Niacinamide",
+    "Salicylic Acid"
+   ],
+   "benefits": [
+    "Oil Control",
+    "Acne & Blemishes",
+    "Barrier Repair"
+   ],
+   "free_from": [
+    "Non-Comedogenic"
+   ],
+   "strengths": [
+    "2% Salicylic Acid",
+    "1.5% Niacinamide"
+   ],
+   "spf": null,
+   "hours": [],
+   "rating": 4.42,
+   "review_count": 536.0
+  },
+  "one_liner": "Deconstruct's ₹224 (100 g) 2% Salicylic Acid face wash for oily skin, value-priced for its category.",
+  "audience": [
+   "Oily-skin users in humid cities",
+   "Teens and 20-somethings with oily, acne-prone skin",
+   "Sensitive or over-exfoliated skin"
+  ],
+  "creator_niches": [
+   "Skincare educators",
+   "College & hostel-life creators",
+   "Men's grooming creators"
+  ],
+  "hooks": [
+   "2% Salicylic Acid, every day for four weeks. Here's my honest diary.",
+   "What Niacinamide actually does, in 30 seconds.",
+   "536 people rated this 4.4/5. I tried it to see why."
+  ],
+  "formats": [
+   "Texture close-up and after-wash skin feel",
+   "Double-cleanse routine",
+   "Oily-skin check-ins through the day"
+  ],
+  "proof_points": [
+   "2% Salicylic Acid",
+   "1.5% Niacinamide",
+   "Non-Comedogenic",
+   "Rated 4.4/5 from 536 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
+   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Deconstruct",
    "title": "Oil Control Serum with 3% Niacinamide & 2% Salicylic Acid With Liposomal Technology",
    "category": "Serum & Face Oil",
    "url": "https://thedeconstruct.in/products/pore-control-serum",
-   "price_inr": 799.0,
+   "price_inr": 599.0,
    "mrp_inr": 799.0,
-   "discount_pct": 0.0,
+   "discount_pct": 25.0,
    "size": 30.0,
    "size_unit": "ml",
    "price_position": "Mid",
@@ -552,7 +871,7 @@
    "rating": 4.66,
    "review_count": 386.0
   },
-  "one_liner": "Deconstruct's ₹799 (30 ml) 3% Niacinamide serum for oily skin, mid-priced for its category.",
+  "one_liner": "Deconstruct's ₹599 (30 ml) 3% Niacinamide serum for oily skin, mid-priced for its category.",
   "audience": [
    "Oily-skin users in humid cities",
    "Teens and 20-somethings with oily, acne-prone skin",
@@ -578,74 +897,6 @@
    "2% Salicylic Acid",
    "Hyaluronic Acid",
    "Rated 4.7/5 from 386 reviews on the brand site"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page.",
-   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
-   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "Deconstruct",
-   "title": "Salicylic Acid Oil Control Face Wash | 2% Salicylic acid + 1.5% Niacinamide",
-   "category": "Face Wash",
-   "url": "https://thedeconstruct.in/products/salicylic-acid-face-wash",
-   "price_inr": 299.0,
-   "mrp_inr": 299.0,
-   "discount_pct": 0.0,
-   "size": 100.0,
-   "size_unit": "g",
-   "price_position": "Mid",
-   "ingredients": [
-    "Niacinamide",
-    "Salicylic Acid"
-   ],
-   "benefits": [
-    "Oil Control",
-    "Acne & Blemishes",
-    "Barrier Repair"
-   ],
-   "free_from": [
-    "Non-Comedogenic"
-   ],
-   "strengths": [
-    "2% Salicylic Acid",
-    "1.5% Niacinamide"
-   ],
-   "spf": null,
-   "hours": [],
-   "rating": 4.41,
-   "review_count": 535.0
-  },
-  "one_liner": "Deconstruct's ₹299 (100 g) 2% Salicylic Acid face wash for oily skin, mid-priced for its category.",
-  "audience": [
-   "Oily-skin users in humid cities",
-   "Teens and 20-somethings with oily, acne-prone skin",
-   "Sensitive or over-exfoliated skin"
-  ],
-  "creator_niches": [
-   "Skincare educators",
-   "College & hostel-life creators",
-   "Men's grooming creators"
-  ],
-  "hooks": [
-   "2% Salicylic Acid, every day for four weeks. Here's my honest diary.",
-   "What Niacinamide actually does, in 30 seconds.",
-   "535 people rated this 4.4/5. I tried it to see why."
-  ],
-  "formats": [
-   "Texture close-up and after-wash skin feel",
-   "Double-cleanse routine",
-   "Oily-skin check-ins through the day"
-  ],
-  "proof_points": [
-   "2% Salicylic Acid",
-   "1.5% Niacinamide",
-   "Non-Comedogenic",
-   "Rated 4.4/5 from 535 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
@@ -687,7 +938,7 @@
     6
    ],
    "rating": 4.11,
-   "review_count": 1186.0
+   "review_count": 1188.0
   },
   "one_liner": "SUGAR Cosmetics' ₹637 lip makeup for hydration.",
   "audience": [
@@ -700,7 +951,7 @@
    "Fashion creators"
   ],
   "hooks": [
-   "1,186 people rated this 4.1/5. I tried it to see why.",
+   "1,188 people rated this 4.1/5. I tried it to see why.",
    "Fragrance-Free and still effective? My honest take."
   ],
   "formats": [
@@ -713,138 +964,12 @@
    "Paraben-Free",
    "Vegan",
    "6-hour claim on the product page",
-   "Rated 4.1/5 from 1,186 reviews on the brand site"
+   "Rated 4.1/5 from 1,188 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
    "Only use the proof points listed here; they are the claims printed on the product page.",
    "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "SUGAR Cosmetics",
-   "title": "Kohl Of Honour Intense Kajal",
-   "category": "Face Makeup",
-   "url": "https://in.sugarcosmetics.com/products/kohl-of-honour-intense-kajal",
-   "price_inr": 249.0,
-   "mrp_inr": 249.0,
-   "discount_pct": 0.0,
-   "size": null,
-   "size_unit": null,
-   "price_position": null,
-   "ingredients": [],
-   "benefits": [
-    "Pigmentation & Dark Spots",
-    "Long-Lasting",
-    "Hydration",
-    "Barrier Repair"
-   ],
-   "free_from": [
-    "Cruelty-Free"
-   ],
-   "strengths": [],
-   "spf": null,
-   "hours": [
-    12
-   ],
-   "rating": 4.07,
-   "review_count": 1149.0
-  },
-  "one_liner": "SUGAR Cosmetics' ₹249 face makeup for dark spots and uneven tone.",
-  "audience": [
-   "Makeup wearers who need all-day wear",
-   "Bridal and occasion shoppers"
-  ],
-  "creator_niches": [
-   "Makeup artists",
-   "GRWM creators",
-   "Bridal & occasion creators"
-  ],
-  "hooks": [
-   "1,149 people rated this 4.1/5. I tried it to see why.",
-   "Cruelty-Free and still effective? My honest take."
-  ],
-  "formats": [
-   "9-to-9 wear test",
-   "Shade match across skin tones",
-   "GRWM"
-  ],
-  "proof_points": [
-   "Cruelty-Free",
-   "12-hour claim on the product page",
-   "Rated 4.1/5 from 1,149 reviews on the brand site"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page.",
-   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "mCaffeine",
-   "title": "Anti-Ageing Night Cream with Black Tea Complex - 50 ml",
-   "category": "Moisturiser",
-   "url": "https://www.mcaffeine.com/products/black-tea-complex-night-cream",
-   "price_inr": 499.0,
-   "mrp_inr": 499.0,
-   "discount_pct": 0.0,
-   "size": 50.0,
-   "size_unit": "ml",
-   "price_position": "Premium",
-   "ingredients": [
-    "Hyaluronic Acid",
-    "Peptides"
-   ],
-   "benefits": [
-    "Hydration",
-    "Anti-Ageing",
-    "Brightening"
-   ],
-   "free_from": [
-    "Vegan"
-   ],
-   "strengths": [
-    "80% Peptides"
-   ],
-   "spf": null,
-   "hours": [],
-   "rating": 4.7,
-   "review_count": 222.0
-  },
-  "one_liner": "mCaffeine's ₹499 (50 ml) 80% Peptides night cream for hydration, premium-priced for its category.",
-  "audience": [
-   "Dry or dehydrated skin, long hours in air-conditioning",
-   "25-40s starting a preventive routine",
-   "Skincare beginners after an even, glowing look"
-  ],
-  "creator_niches": [
-   "Skincare educators",
-   "Minimal-routine creators",
-   "Makeup artists (prep step)"
-  ],
-  "hooks": [
-   "80% Peptides, every day for four weeks. Here's my honest diary.",
-   "What Hyaluronic Acid actually does, in 30 seconds.",
-   "222 people rated this 4.7/5. I tried it to see why."
-  ],
-  "formats": [
-   "Texture swatch with an absorption timer",
-   "Under-makeup wear test",
-   "Night routine reel"
-  ],
-  "proof_points": [
-   "80% Peptides",
-   "Hyaluronic Acid",
-   "Vegan",
-   "Rated 4.7/5 from 222 reviews on the brand site"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page."
   ],
   "written_by": "rules"
  },
@@ -897,6 +1022,60 @@
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
    "Only use the proof points listed here; they are the claims printed on the product page.",
    "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Foxtale",
+   "title": "Glow sunscreen SPF 50, In-Vivo Tested with PA++++",
+   "category": "Sunscreen",
+   "url": "https://www.foxtale.in/products/glow-sunscreen",
+   "price_inr": 545.0,
+   "mrp_inr": 545.0,
+   "discount_pct": 0.0,
+   "size": 80.0,
+   "size_unit": "ml",
+   "price_position": "Value",
+   "ingredients": [],
+   "benefits": [
+    "Brightening",
+    "Sun Protection"
+   ],
+   "free_from": [],
+   "strengths": [],
+   "spf": 50.0,
+   "hours": [],
+   "rating": 4.8,
+   "review_count": 653.0
+  },
+  "one_liner": "Foxtale's ₹545 (80 ml) sunscreen for a brighter glow, value-priced for its category.",
+  "audience": [
+   "Skincare beginners after an even, glowing look",
+   "Daily commuters and outdoor-heavy routines"
+  ],
+  "creator_niches": [
+   "Skincare educators",
+   "Travel & outdoor creators",
+   "Fitness creators"
+  ],
+  "hooks": [
+   "Does this SPF 50 pass the white-cast test? Let's find out outdoors.",
+   "653 people rated this 4.8/5. I tried it to see why."
+  ],
+  "formats": [
+   "White-cast and finish test across skin tones",
+   "Midday reapplication over makeup",
+   "Full commute-day wear test"
+  ],
+  "proof_points": [
+   "SPF 50",
+   "Rated 4.8/5 from 653 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "Show a realistic amount and mention reapplying through the day."
   ],
   "written_by": "rules"
  },
@@ -1010,67 +1189,6 @@
  {
   "product": {
    "brand": "Minimalist",
-   "title": "Kojic + Mandelic 2.5% Body Lotion",
-   "category": "Body Care",
-   "url": "https://beminimalist.co/products/kojic-mandelic-body-lotion",
-   "price_inr": 379.0,
-   "mrp_inr": 399.0,
-   "discount_pct": 5.0,
-   "size": null,
-   "size_unit": null,
-   "price_position": null,
-   "ingredients": [
-    "Niacinamide",
-    "Kojic Acid"
-   ],
-   "benefits": [
-    "Hydration",
-    "Pigmentation & Dark Spots"
-   ],
-   "free_from": [],
-   "strengths": [
-    "2.5% Kojic Acid"
-   ],
-   "spf": null,
-   "hours": [],
-   "rating": 4.68,
-   "review_count": 19.0
-  },
-  "one_liner": "Minimalist's ₹379 2.5% Kojic Acid body lotion for hydration.",
-  "audience": [
-   "Dry or dehydrated skin, long hours in air-conditioning",
-   "People dealing with tanning, dark spots or uneven tone"
-  ],
-  "creator_niches": [
-   "Lifestyle vloggers",
-   "Self-care creators",
-   "ASMR creators"
-  ],
-  "hooks": [
-   "2.5% Kojic Acid, every day for four weeks. Here's my honest diary.",
-   "What Niacinamide actually does, in 30 seconds."
-  ],
-  "formats": [
-   "Shower routine ASMR",
-   "Texture and scent first impressions",
-   "Weekly self-care reset"
-  ],
-  "proof_points": [
-   "2.5% Kojic Acid",
-   "Niacinamide",
-   "Rated 4.7/5 from 19 reviews on the brand site"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page.",
-   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
-   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "Minimalist",
    "title": "Anti Dandruff Shampoo 3.5%",
    "category": "Shampoo & Conditioner",
    "url": "https://beminimalist.co/products/anti-dandruff-shampoo",
@@ -1092,8 +1210,8 @@
    "strengths": [],
    "spf": null,
    "hours": [],
-   "rating": 4.76,
-   "review_count": 212.0
+   "rating": 4.77,
+   "review_count": 214.0
   },
   "one_liner": "Minimalist's ₹252 (100 ml) Salicylic Acid shampoo for dandruff, premium-priced for its category.",
   "audience": [
@@ -1108,7 +1226,7 @@
   ],
   "hooks": [
    "What Salicylic Acid actually does, in 30 seconds.",
-   "212 people rated this 4.8/5. I tried it to see why."
+   "214 people rated this 4.8/5. I tried it to see why."
   ],
   "formats": [
    "Wash-day routine",
@@ -1117,13 +1235,78 @@
   ],
   "proof_points": [
    "Salicylic Acid",
-   "Rated 4.8/5 from 212 reviews on the brand site"
+   "Rated 4.8/5 from 214 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
    "Only use the proof points listed here; they are the claims printed on the product page.",
    "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
    "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Deconstruct",
+   "title": "Deconstruct Bright + Glow 15% Vitamin C Serum with Liposomal Technology",
+   "category": "Serum & Face Oil",
+   "url": "https://thedeconstruct.in/products/15-vitamin-c-serum-with-liposomal-technology",
+   "price_inr": 599.0,
+   "mrp_inr": 799.0,
+   "discount_pct": 25.0,
+   "size": 20.0,
+   "size_unit": "ml",
+   "price_position": "Premium",
+   "ingredients": [
+    "Vitamin C",
+    "Centella / Cica"
+   ],
+   "benefits": [
+    "Brightening",
+    "Hydration",
+    "Pigmentation & Dark Spots",
+    "Barrier Repair"
+   ],
+   "free_from": [],
+   "strengths": [
+    "15% Vitamin C",
+    "0.50% Centella / Cica"
+   ],
+   "spf": null,
+   "hours": [],
+   "rating": 4.3,
+   "review_count": 237.0
+  },
+  "one_liner": "Deconstruct's ₹599 (20 ml) 15% Vitamin C serum for a brighter glow, premium-priced for its category.",
+  "audience": [
+   "Skincare beginners after an even, glowing look",
+   "Dry or dehydrated skin, long hours in air-conditioning",
+   "People dealing with tanning, dark spots or uneven tone"
+  ],
+  "creator_niches": [
+   "Ingredient-explainer skinfluencers",
+   "Dermatologist creators",
+   "Routine-diary creators"
+  ],
+  "hooks": [
+   "15% Vitamin C, every day for four weeks. Here's my honest diary.",
+   "What Vitamin C actually does, in 30 seconds.",
+   "237 people rated this 4.3/5. I tried it to see why."
+  ],
+  "formats": [
+   "28-day routine diary, same light and angle each week",
+   "30-second ingredient explainer",
+   "Where it goes in an AM/PM layering routine"
+  ],
+  "proof_points": [
+   "15% Vitamin C",
+   "0.50% Centella / Cica",
+   "Rated 4.3/5 from 237 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
   ],
   "written_by": "rules"
  },
@@ -1154,8 +1337,8 @@
    ],
    "spf": null,
    "hours": [],
-   "rating": 4.8,
-   "review_count": 121.0
+   "rating": 4.81,
+   "review_count": 122.0
   },
   "one_liner": "Minimalist's ₹759 0.1% Retinol serum for early signs of ageing.",
   "audience": [
@@ -1170,7 +1353,7 @@
   "hooks": [
    "0.1% Retinol, every day for four weeks. Here's my honest diary.",
    "What Retinol actually does, in 30 seconds.",
-   "121 people rated this 4.8/5. I tried it to see why."
+   "122 people rated this 4.8/5. I tried it to see why."
   ],
   "formats": [
    "28-day routine diary, same light and angle each week",
@@ -1181,7 +1364,7 @@
    "0.1% Retinol",
    "Bakuchiol",
    "Squalane",
-   "Rated 4.8/5 from 121 reviews on the brand site"
+   "Rated 4.8/5 from 122 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
@@ -1192,49 +1375,66 @@
  },
  {
   "product": {
-   "brand": "Bombay Shaving Company",
-   "title": "Blue Storm, 50ml",
-   "category": "Fragrance",
-   "url": "https://www.bombayshavingcompany.com/products/blue-storm-50ml",
-   "price_inr": 649.0,
-   "mrp_inr": 649.0,
-   "discount_pct": 0.0,
+   "brand": "Deconstruct",
+   "title": "Salicylic Acid Gel Sunscreen",
+   "category": "Sunscreen",
+   "url": "https://thedeconstruct.in/products/salicylic-acid-gel-sunscreen",
+   "price_inr": 337.0,
+   "mrp_inr": 449.0,
+   "discount_pct": 24.9,
    "size": 50.0,
-   "size_unit": "ml",
-   "price_position": "Premium",
-   "ingredients": [],
-   "benefits": [],
+   "size_unit": "g",
+   "price_position": "Value",
+   "ingredients": [
+    "Salicylic Acid"
+   ],
+   "benefits": [
+    "Acne & Blemishes",
+    "Oil Control",
+    "Hydration",
+    "Sun Protection",
+    "Barrier Repair"
+   ],
    "free_from": [],
-   "strengths": [],
+   "strengths": [
+    "2% Salicylic Acid"
+   ],
    "spf": null,
    "hours": [],
-   "rating": 4.57,
-   "review_count": 153.0
+   "rating": 4.16,
+   "review_count": 257.0
   },
-  "one_liner": "Bombay Shaving Company's ₹649 (50 ml) fragrance, premium-priced for its category.",
+  "one_liner": "Deconstruct's ₹337 (50 g) 2% Salicylic Acid sunscreen for acne-prone skin, value-priced for its category.",
   "audience": [
-   "Young professionals building a signature scent",
-   "Festive and gifting shoppers"
+   "Teens and 20-somethings with oily, acne-prone skin",
+   "Oily-skin users in humid cities",
+   "Dry or dehydrated skin, long hours in air-conditioning"
   ],
   "creator_niches": [
-   "Fragrance reviewers",
-   "Fashion & lifestyle creators"
+   "Skincare educators",
+   "Travel & outdoor creators",
+   "Fitness creators"
   ],
   "hooks": [
-   "153 people rated this 4.6/5. I tried it to see why.",
-   "The fragrance I'd hand a friend who's just starting out."
+   "2% Salicylic Acid, every day for four weeks. Here's my honest diary.",
+   "What Salicylic Acid actually does, in 30 seconds.",
+   "257 people rated this 4.2/5. I tried it to see why."
   ],
   "formats": [
-   "Describe the scent before showing the bottle",
-   "Longevity check across a day",
-   "Occasion pairing"
+   "White-cast and finish test across skin tones",
+   "Midday reapplication over makeup",
+   "Full commute-day wear test"
   ],
   "proof_points": [
-   "Rated 4.6/5 from 153 reviews on the brand site"
+   "2% Salicylic Acid",
+   "Rated 4.2/5 from 257 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page."
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
+   "Show a realistic amount and mention reapplying through the day.",
+   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
   ],
   "written_by": "rules"
  },
@@ -1316,7 +1516,7 @@
    "spf": null,
    "hours": [],
    "rating": 4.76,
-   "review_count": 191.0
+   "review_count": 196.0
   },
   "one_liner": "Minimalist's ₹284 (30 g) Ceramides moisturizer for hydration, premium-priced for its category.",
   "audience": [
@@ -1330,7 +1530,7 @@
   ],
   "hooks": [
    "What Ceramides actually does, in 30 seconds.",
-   "191 people rated this 4.8/5. I tried it to see why."
+   "196 people rated this 4.8/5. I tried it to see why."
   ],
   "formats": [
    "Texture swatch with an absorption timer",
@@ -1339,11 +1539,72 @@
   ],
   "proof_points": [
    "Ceramides",
-   "Rated 4.8/5 from 191 reviews on the brand site"
+   "Rated 4.8/5 from 196 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
    "Only use the proof points listed here; they are the claims printed on the product page."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Minimalist",
+   "title": "Niacinamide 5% Face Serum 10ml",
+   "category": "Serum & Face Oil",
+   "url": "https://beminimalist.co/products/niacinamide-5-face-serum-10ml",
+   "price_inr": 237.0,
+   "mrp_inr": 249.0,
+   "discount_pct": 4.8,
+   "size": 10.0,
+   "size_unit": "ml",
+   "price_position": "Mid",
+   "ingredients": [
+    "Niacinamide"
+   ],
+   "benefits": [
+    "Acne & Blemishes",
+    "Hydration",
+    "Anti-Ageing"
+   ],
+   "free_from": [],
+   "strengths": [
+    "5% Niacinamide"
+   ],
+   "spf": null,
+   "hours": [],
+   "rating": 4.75,
+   "review_count": 73.0
+  },
+  "one_liner": "Minimalist's ₹237 (10 ml) 5% Niacinamide serum for acne-prone skin, mid-priced for its category.",
+  "audience": [
+   "Teens and 20-somethings with oily, acne-prone skin",
+   "Dry or dehydrated skin, long hours in air-conditioning",
+   "25-40s starting a preventive routine"
+  ],
+  "creator_niches": [
+   "Ingredient-explainer skinfluencers",
+   "Dermatologist creators",
+   "Routine-diary creators"
+  ],
+  "hooks": [
+   "5% Niacinamide, every day for four weeks. Here's my honest diary.",
+   "What Niacinamide actually does, in 30 seconds.",
+   "73 people rated this 4.8/5. I tried it to see why."
+  ],
+  "formats": [
+   "28-day routine diary, same light and angle each week",
+   "30-second ingredient explainer",
+   "Where it goes in an AM/PM layering routine"
+  ],
+  "proof_points": [
+   "5% Niacinamide",
+   "Rated 4.8/5 from 73 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
   ],
   "written_by": "rules"
  },
@@ -1401,14 +1662,14 @@
  },
  {
   "product": {
-   "brand": "mCaffeine",
-   "title": "Forest Dew Nourishing Milky Body Wash - 250ml",
-   "category": "Body Care",
-   "url": "https://www.mcaffeine.com/products/lipid-rich-care-forest-dew-perfume-body-wash",
-   "price_inr": 499.0,
-   "mrp_inr": 499.0,
+   "brand": "Bombay Shaving Company",
+   "title": "Miami, 10ml",
+   "category": "Fragrance",
+   "url": "https://www.bombayshavingcompany.com/products/miami-10ml-1",
+   "price_inr": 99.0,
+   "mrp_inr": 99.0,
    "discount_pct": 0.0,
-   "size": 250.0,
+   "size": 10.0,
    "size_unit": "ml",
    "price_position": "Mid",
    "ingredients": [],
@@ -1417,109 +1678,10 @@
    "strengths": [],
    "spf": null,
    "hours": [],
-   "rating": 4.52,
-   "review_count": 71.0
+   "rating": 4.58,
+   "review_count": 53.0
   },
-  "one_liner": "mCaffeine's ₹499 (250 ml) body care, mid-priced for its category.",
-  "audience": [
-   "Broad beauty and personal-care shoppers"
-  ],
-  "creator_niches": [
-   "Lifestyle vloggers",
-   "Self-care creators",
-   "ASMR creators"
-  ],
-  "hooks": [
-   "71 people rated this 4.5/5. I tried it to see why.",
-   "The body care I'd hand a friend who's just starting out."
-  ],
-  "formats": [
-   "Shower routine ASMR",
-   "Texture and scent first impressions",
-   "Weekly self-care reset"
-  ],
-  "proof_points": [
-   "Rated 4.5/5 from 71 reviews on the brand site"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "Beardo",
-   "title": "Beard Color for Men - Natural Black",
-   "category": "Beard & Shaving",
-   "url": "https://www.beardo.in/products/beard-color-mens-day-duplicated",
-   "price_inr": 450.0,
-   "mrp_inr": 450.0,
-   "discount_pct": 0.0,
-   "size": 60.0,
-   "size_unit": "ml",
-   "price_position": "Premium",
-   "ingredients": [],
-   "benefits": [],
-   "free_from": [],
-   "strengths": [],
-   "spf": null,
-   "hours": [],
-   "rating": 4.52,
-   "review_count": 63.0
-  },
-  "one_liner": "Beardo's ₹450 (60 ml) beard & shaving, premium-priced for its category.",
-  "audience": [
-   "Men building a first grooming routine",
-   "Bearded men who want a neater look"
-  ],
-  "creator_niches": [
-   "Men's grooming creators",
-   "Fitness creators",
-   "Office-wear creators"
-  ],
-  "hooks": [
-   "63 people rated this 4.5/5. I tried it to see why.",
-   "The beard & shaving I'd hand a friend who's just starting out."
-  ],
-  "formats": [
-   "Grooming routine POV",
-   "Office-ready in 5 minutes",
-   "Before/after trim"
-  ],
-  "proof_points": [
-   "Rated 4.5/5 from 63 reviews on the brand site"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "mCaffeine",
-   "title": "Sage Wood Serum Perfume Body Lotion - 275ml",
-   "category": "Fragrance",
-   "url": "https://www.mcaffeine.com/products/sage-wood-3-nmf-serum-perfume-body-lotion-275ml",
-   "price_inr": 549.0,
-   "mrp_inr": 549.0,
-   "discount_pct": 0.0,
-   "size": 275.0,
-   "size_unit": "ml",
-   "price_position": "Value",
-   "ingredients": [],
-   "benefits": [
-    "Hydration"
-   ],
-   "free_from": [],
-   "strengths": [],
-   "spf": null,
-   "hours": [],
-   "rating": 4.71,
-   "review_count": 31.0
-  },
-  "one_liner": "mCaffeine's ₹549 (275 ml) body lotion for hydration, value-priced for its category.",
+  "one_liner": "Bombay Shaving Company's ₹99 (10 ml) fragrance, mid-priced for its category.",
   "audience": [
    "Young professionals building a signature scent",
    "Festive and gifting shoppers"
@@ -1529,6 +1691,7 @@
    "Fashion & lifestyle creators"
   ],
   "hooks": [
+   "53 people rated this 4.6/5. I tried it to see why.",
    "The fragrance I'd hand a friend who's just starting out."
   ],
   "formats": [
@@ -1537,7 +1700,7 @@
    "Occasion pairing"
   ],
   "proof_points": [
-   "Rated 4.7/5 from 31 reviews on the brand site"
+   "Rated 4.6/5 from 53 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
@@ -1598,14 +1761,70 @@
  },
  {
   "product": {
-   "brand": "mCaffeine",
-   "title": "Forest Dew Serum Perfume Body Lotion - 275ml",
-   "category": "Fragrance",
-   "url": "https://www.mcaffeine.com/products/forest-dew-3-nmf-serum-perfume-body-lotion-275ml",
-   "price_inr": 549.0,
-   "mrp_inr": 549.0,
+   "brand": "Beardo",
+   "title": "Acne Clear Foam Facewash",
+   "category": "Face Wash",
+   "url": "https://www.beardo.in/products/beardo-acne-clear-foam-face-wash-buy3-799-8236611076404",
+   "price_inr": 299.0,
+   "mrp_inr": 350.0,
+   "discount_pct": 14.6,
+   "size": 100.0,
+   "size_unit": "ml",
+   "price_position": "Mid",
+   "ingredients": [],
+   "benefits": [
+    "Acne & Blemishes",
+    "Brightening"
+   ],
+   "free_from": [
+    "Sulphate-Free"
+   ],
+   "strengths": [],
+   "spf": null,
+   "hours": [],
+   "rating": 4.6,
+   "review_count": 5.0
+  },
+  "one_liner": "Beardo's ₹299 (100 ml) face wash for acne-prone skin, mid-priced for its category.",
+  "audience": [
+   "Teens and 20-somethings with oily, acne-prone skin",
+   "Skincare beginners after an even, glowing look"
+  ],
+  "creator_niches": [
+   "Skincare educators",
+   "College & hostel-life creators",
+   "Men's grooming creators"
+  ],
+  "hooks": [
+   "Sulphate-Free and still effective? My honest take.",
+   "The face wash I'd hand a friend who's just starting out."
+  ],
+  "formats": [
+   "Texture close-up and after-wash skin feel",
+   "Double-cleanse routine",
+   "Oily-skin check-ins through the day"
+  ],
+  "proof_points": [
+   "Sulphate-Free",
+   "Rated 4.6/5 from 5 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Beardo",
+   "title": "Activated Charcoal Bodywash",
+   "category": "Other",
+   "url": "https://www.beardo.in/products/beardo-activated-charcoal-bodywash-buy3-799-8238304493876",
+   "price_inr": 299.0,
+   "mrp_inr": 299.0,
    "discount_pct": 0.0,
-   "size": 275.0,
+   "size": 200.0,
    "size_unit": "ml",
    "price_position": "Value",
    "ingredients": [],
@@ -1616,151 +1835,31 @@
    "strengths": [],
    "spf": null,
    "hours": [],
-   "rating": 4.74,
-   "review_count": 23.0
+   "rating": 4.6,
+   "review_count": 5.0
   },
-  "one_liner": "mCaffeine's ₹549 (275 ml) body lotion for hydration, value-priced for its category.",
+  "one_liner": "Beardo's ₹299 (200 ml) other for hydration, value-priced for its category.",
   "audience": [
-   "Young professionals building a signature scent",
-   "Festive and gifting shoppers"
+   "Dry or dehydrated skin, long hours in air-conditioning"
   ],
   "creator_niches": [
-   "Fragrance reviewers",
-   "Fashion & lifestyle creators"
+   "Lifestyle creators",
+   "Honest-review creators"
   ],
   "hooks": [
-   "The fragrance I'd hand a friend who's just starting out."
+   "The other I'd hand a friend who's just starting out."
   ],
   "formats": [
-   "Describe the scent before showing the bottle",
-   "Longevity check across a day",
-   "Occasion pairing"
+   "Honest first impressions",
+   "Routine integration",
+   "Day-in-the-life"
   ],
   "proof_points": [
-   "Rated 4.7/5 from 23 reviews on the brand site"
+   "Rated 4.6/5 from 5 reviews on the brand site"
   ],
   "guardrails": [
    "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
    "Only use the proof points listed here; they are the claims printed on the product page."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "Beardo",
-   "title": "Beard Serum",
-   "category": "Beard & Shaving",
-   "url": "https://www.beardo.in/products/beardo-beard-serum-mens-day-duplicated",
-   "price_inr": 449.0,
-   "mrp_inr": 449.0,
-   "discount_pct": 0.0,
-   "size": 50.0,
-   "size_unit": "ml",
-   "price_position": "Premium",
-   "ingredients": [],
-   "benefits": [
-    "Hydration"
-   ],
-   "free_from": [
-    "Paraben-Free",
-    "Sulphate-Free"
-   ],
-   "strengths": [],
-   "spf": null,
-   "hours": [],
-   "rating": 4.75,
-   "review_count": 20.0
-  },
-  "one_liner": "Beardo's ₹449 (50 ml) serum for hydration, premium-priced for its category.",
-  "audience": [
-   "Men building a first grooming routine",
-   "Bearded men who want a neater look"
-  ],
-  "creator_niches": [
-   "Men's grooming creators",
-   "Fitness creators",
-   "Office-wear creators"
-  ],
-  "hooks": [
-   "Paraben-Free and still effective? My honest take.",
-   "The beard & shaving I'd hand a friend who's just starting out."
-  ],
-  "formats": [
-   "Grooming routine POV",
-   "Office-ready in 5 minutes",
-   "Before/after trim"
-  ],
-  "proof_points": [
-   "Paraben-Free",
-   "Sulphate-Free",
-   "Rated 4.8/5 from 20 reviews on the brand site"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "Plum",
-   "title": "RetiSync Skin-Firming 0.05% Retinal Night Serum",
-   "category": "Serum & Face Oil",
-   "url": "https://plumgoodness.com/products/plum-retisync-skin-firming-0-05-retinal-night-serum",
-   "price_inr": 799.0,
-   "mrp_inr": 799.0,
-   "discount_pct": 0.0,
-   "size": null,
-   "size_unit": null,
-   "price_position": null,
-   "ingredients": [
-    "Retinol",
-    "Peptides"
-   ],
-   "benefits": [
-    "Oil Control",
-    "Anti-Ageing",
-    "Pigmentation & Dark Spots",
-    "Barrier Repair"
-   ],
-   "free_from": [],
-   "strengths": [
-    "0.05% Retinol"
-   ],
-   "spf": null,
-   "hours": [],
-   "rating": null,
-   "review_count": null
-  },
-  "one_liner": "Plum's ₹799 0.05% Retinol serum for oily skin.",
-  "audience": [
-   "Oily-skin users in humid cities",
-   "25-40s starting a preventive routine",
-   "People dealing with tanning, dark spots or uneven tone"
-  ],
-  "creator_niches": [
-   "Ingredient-explainer skinfluencers",
-   "Dermatologist creators",
-   "Routine-diary creators"
-  ],
-  "hooks": [
-   "0.05% Retinol, every day for four weeks. Here's my honest diary.",
-   "What Retinol actually does, in 30 seconds."
-  ],
-  "formats": [
-   "28-day routine diary, same light and angle each week",
-   "30-second ingredient explainer",
-   "Where it goes in an AM/PM layering routine"
-  ],
-  "proof_points": [
-   "0.05% Retinol",
-   "Peptides"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page.",
-   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
-   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
   ],
   "written_by": "rules"
  },
@@ -1831,90 +1930,25 @@
  {
   "product": {
    "brand": "Pilgrim",
-   "title": "Korean Rice Water Hydra Glow Moisturizer",
-   "category": "Moisturiser",
-   "url": "https://discoverpilgrim.com/products/korean-rice-water-hydra-glow-moisturizer-1",
-   "price_inr": 699.0,
-   "mrp_inr": 699.0,
+   "title": "Korean Rice Water Hydra Glow Gel Face Wash",
+   "category": "Face Wash",
+   "url": "https://discoverpilgrim.com/products/korean-rice-water-hydra-glow-gel-face-wash-2",
+   "price_inr": 245.0,
+   "mrp_inr": 245.0,
    "discount_pct": 0.0,
-   "size": 200.0,
-   "size_unit": "g",
-   "price_position": "Value",
+   "size": 100.0,
+   "size_unit": "ml",
+   "price_position": "Mid",
    "ingredients": [
     "Niacinamide",
     "Hyaluronic Acid",
-    "Ceramides",
     "Rice Water"
    ],
    "benefits": [
     "Brightening",
     "Hydration",
     "Pigmentation & Dark Spots",
-    "Barrier Repair"
-   ],
-   "free_from": [],
-   "strengths": [
-    "3% Niacinamide"
-   ],
-   "spf": null,
-   "hours": [],
-   "rating": null,
-   "review_count": null
-  },
-  "one_liner": "Pilgrim's ₹699 (200 g) 3% Niacinamide moisturizer for a brighter glow, value-priced for its category.",
-  "audience": [
-   "Skincare beginners after an even, glowing look",
-   "Dry or dehydrated skin, long hours in air-conditioning",
-   "People dealing with tanning, dark spots or uneven tone"
-  ],
-  "creator_niches": [
-   "Skincare educators",
-   "Minimal-routine creators",
-   "Makeup artists (prep step)"
-  ],
-  "hooks": [
-   "3% Niacinamide, every day for four weeks. Here's my honest diary.",
-   "What Niacinamide actually does, in 30 seconds."
-  ],
-  "formats": [
-   "Texture swatch with an absorption timer",
-   "Under-makeup wear test",
-   "Night routine reel"
-  ],
-  "proof_points": [
-   "3% Niacinamide",
-   "Hyaluronic Acid",
-   "Ceramides",
-   "Rice Water"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page.",
-   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "Plum",
-   "title": "CeraSense™ Barrier Repair Serum For Dry & Irritated Skin",
-   "category": "Serum & Face Oil",
-   "url": "https://plumgoodness.com/products/cerasense-barrier-repair-serum-for-dry-irritated-skin",
-   "price_inr": 699.0,
-   "mrp_inr": 699.0,
-   "discount_pct": 0.0,
-   "size": null,
-   "size_unit": null,
-   "price_position": null,
-   "ingredients": [
-    "Vitamin C"
-   ],
-   "benefits": [
-    "Brightening",
-    "Acne & Blemishes",
-    "Hydration",
-    "Pigmentation & Dark Spots",
-    "Barrier Repair"
+    "Long-Lasting"
    ],
    "free_from": [],
    "strengths": [],
@@ -1923,68 +1957,7 @@
    "rating": null,
    "review_count": null
   },
-  "one_liner": "Plum's ₹699 Vitamin C serum for a brighter glow.",
-  "audience": [
-   "Skincare beginners after an even, glowing look",
-   "Teens and 20-somethings with oily, acne-prone skin",
-   "Dry or dehydrated skin, long hours in air-conditioning"
-  ],
-  "creator_niches": [
-   "Ingredient-explainer skinfluencers",
-   "Dermatologist creators",
-   "Routine-diary creators"
-  ],
-  "hooks": [
-   "What Vitamin C actually does, in 30 seconds.",
-   "The serum & face oil I'd hand a friend who's just starting out."
-  ],
-  "formats": [
-   "28-day routine diary, same light and angle each week",
-   "30-second ingredient explainer",
-   "Where it goes in an AM/PM layering routine"
-  ],
-  "proof_points": [
-   "Vitamin C"
-  ],
-  "guardrails": [
-   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
-   "Only use the proof points listed here; they are the claims printed on the product page.",
-   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience."
-  ],
-  "written_by": "rules"
- },
- {
-  "product": {
-   "brand": "Pilgrim",
-   "title": "Korean Rice Water Hydra Glow Moisturizer",
-   "category": "Moisturiser",
-   "url": "https://discoverpilgrim.com/products/korean-rice-water-hydra-glow-moisturizer-for-dry-skin",
-   "price_inr": 449.0,
-   "mrp_inr": 449.0,
-   "discount_pct": 0.0,
-   "size": 100.0,
-   "size_unit": "g",
-   "price_position": "Value",
-   "ingredients": [
-    "Niacinamide",
-    "Hyaluronic Acid",
-    "Rice Water"
-   ],
-   "benefits": [
-    "Brightening",
-    "Hydration",
-    "Pigmentation & Dark Spots"
-   ],
-   "free_from": [],
-   "strengths": [
-    "3% Niacinamide"
-   ],
-   "spf": null,
-   "hours": [],
-   "rating": null,
-   "review_count": null
-  },
-  "one_liner": "Pilgrim's ₹449 (100 g) 3% Niacinamide moisturizer for a brighter glow, value-priced for its category.",
+  "one_liner": "Pilgrim's ₹245 (100 ml) Niacinamide face wash for a brighter glow, mid-priced for its category.",
   "audience": [
    "Skincare beginners after an even, glowing look",
    "Dry or dehydrated skin, long hours in air-conditioning",
@@ -1992,20 +1965,20 @@
   ],
   "creator_niches": [
    "Skincare educators",
-   "Minimal-routine creators",
-   "Makeup artists (prep step)"
+   "College & hostel-life creators",
+   "Men's grooming creators"
   ],
   "hooks": [
-   "3% Niacinamide, every day for four weeks. Here's my honest diary.",
-   "What Niacinamide actually does, in 30 seconds."
+   "What Niacinamide actually does, in 30 seconds.",
+   "The face wash I'd hand a friend who's just starting out."
   ],
   "formats": [
-   "Texture swatch with an absorption timer",
-   "Under-makeup wear test",
-   "Night routine reel"
+   "Texture close-up and after-wash skin feel",
+   "Double-cleanse routine",
+   "Oily-skin check-ins through the day"
   ],
   "proof_points": [
-   "3% Niacinamide",
+   "Niacinamide",
    "Hyaluronic Acid",
    "Rice Water"
   ],
@@ -2078,6 +2051,201 @@
  },
  {
   "product": {
+   "brand": "Plum",
+   "title": "Volcanic Minerals & 0.5% Salicylic Acid Shampoo For Dandruff-Prone Hair**",
+   "category": "Shampoo & Conditioner",
+   "url": "https://plumgoodness.com/products/volcanic-minerals-0-5-salicylic-acid-shampoo-for-dandruff-prone-hair",
+   "price_inr": 99.0,
+   "mrp_inr": 220.0,
+   "discount_pct": 55.0,
+   "size": null,
+   "size_unit": null,
+   "price_position": null,
+   "ingredients": [
+    "Niacinamide",
+    "Salicylic Acid"
+   ],
+   "benefits": [
+    "Dandruff",
+    "Hydration",
+    "Barrier Repair"
+   ],
+   "free_from": [],
+   "strengths": [
+    "0.5% Salicylic Acid"
+   ],
+   "spf": null,
+   "hours": [
+    72
+   ],
+   "rating": null,
+   "review_count": null
+  },
+  "one_liner": "Plum's ₹99 0.5% Salicylic Acid shampoo for dandruff.",
+  "audience": [
+   "People with flaky, itchy scalps",
+   "Dry or dehydrated skin, long hours in air-conditioning",
+   "Sensitive or over-exfoliated skin"
+  ],
+  "creator_niches": [
+   "Haircare creators",
+   "Curly-hair community",
+   "Wash-day vloggers"
+  ],
+  "hooks": [
+   "0.5% Salicylic Acid, every day for four weeks. Here's my honest diary.",
+   "What Niacinamide actually does, in 30 seconds.",
+   "₹99 instead of ₹220: worth it?"
+  ],
+  "formats": [
+   "Wash-day routine",
+   "Ingredient explainer",
+   "Week-long hair-feel check-ins"
+  ],
+  "proof_points": [
+   "0.5% Salicylic Acid",
+   "Niacinamide",
+   "72-hour claim on the product page"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
+   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Plum",
+   "title": "Volcanic Minerals & 0.5% Salicylic Acid Shampoo For Dandruff-Prone Hair | Pack of 2",
+   "category": "Shampoo & Conditioner",
+   "url": "https://plumgoodness.com/products/volcanic-minerals-0-5-salicylic-acid-shampoo-for-dandruff-prone-hair-copy-1",
+   "price_inr": 1188.0,
+   "mrp_inr": 1698.0,
+   "discount_pct": 30.0,
+   "size": null,
+   "size_unit": null,
+   "price_position": null,
+   "ingredients": [
+    "Niacinamide",
+    "Salicylic Acid"
+   ],
+   "benefits": [
+    "Hydration",
+    "Dandruff",
+    "Barrier Repair"
+   ],
+   "free_from": [],
+   "strengths": [
+    "0.5% Salicylic Acid"
+   ],
+   "spf": null,
+   "hours": [
+    72
+   ],
+   "rating": null,
+   "review_count": null
+  },
+  "one_liner": "Plum's ₹1,188 0.5% Salicylic Acid shampoo for hydration.",
+  "audience": [
+   "Dry or dehydrated skin, long hours in air-conditioning",
+   "People with flaky, itchy scalps",
+   "Sensitive or over-exfoliated skin"
+  ],
+  "creator_niches": [
+   "Haircare creators",
+   "Curly-hair community",
+   "Wash-day vloggers"
+  ],
+  "hooks": [
+   "0.5% Salicylic Acid, every day for four weeks. Here's my honest diary.",
+   "What Niacinamide actually does, in 30 seconds.",
+   "₹1,188 instead of ₹1,698: worth it?"
+  ],
+  "formats": [
+   "Wash-day routine",
+   "Ingredient explainer",
+   "Week-long hair-feel check-ins"
+  ],
+  "proof_points": [
+   "0.5% Salicylic Acid",
+   "Niacinamide",
+   "72-hour claim on the product page"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
+   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Plum",
+   "title": "RetiSync Skin-Firming 0.05% Retinal Night Serum",
+   "category": "Serum & Face Oil",
+   "url": "https://plumgoodness.com/products/plum-retisync-skin-firming-0-05-retinal-night-serum",
+   "price_inr": 799.0,
+   "mrp_inr": 799.0,
+   "discount_pct": 0.0,
+   "size": null,
+   "size_unit": null,
+   "price_position": null,
+   "ingredients": [
+    "Retinol",
+    "Peptides"
+   ],
+   "benefits": [
+    "Oil Control",
+    "Anti-Ageing",
+    "Pigmentation & Dark Spots",
+    "Barrier Repair"
+   ],
+   "free_from": [],
+   "strengths": [
+    "0.05% Retinol"
+   ],
+   "spf": null,
+   "hours": [],
+   "rating": null,
+   "review_count": null
+  },
+  "one_liner": "Plum's ₹799 0.05% Retinol serum for oily skin.",
+  "audience": [
+   "Oily-skin users in humid cities",
+   "25-40s starting a preventive routine",
+   "People dealing with tanning, dark spots or uneven tone"
+  ],
+  "creator_niches": [
+   "Ingredient-explainer skinfluencers",
+   "Dermatologist creators",
+   "Routine-diary creators"
+  ],
+  "hooks": [
+   "0.05% Retinol, every day for four weeks. Here's my honest diary.",
+   "What Retinol actually does, in 30 seconds."
+  ],
+  "formats": [
+   "28-day routine diary, same light and angle each week",
+   "30-second ingredient explainer",
+   "Where it goes in an AM/PM layering routine"
+  ],
+  "proof_points": [
+   "0.05% Retinol",
+   "Peptides"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
+   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
    "brand": "Pilgrim",
    "title": "Korean Aloe Anti-Acne Gel Facewash",
    "category": "Face Wash",
@@ -2087,7 +2255,7 @@
    "discount_pct": 0.0,
    "size": 150.0,
    "size_unit": "ml",
-   "price_position": "Value",
+   "price_position": "Mid",
    "ingredients": [
     "Niacinamide",
     "Hyaluronic Acid",
@@ -2111,7 +2279,7 @@
    "rating": null,
    "review_count": null
   },
-  "one_liner": "Pilgrim's ₹365 (150 ml) 2% Salicylic Acid gel for a brighter glow, value-priced for its category.",
+  "one_liner": "Pilgrim's ₹365 (150 ml) 2% Salicylic Acid gel for a brighter glow, mid-priced for its category.",
   "audience": [
    "Skincare beginners after an even, glowing look",
    "Teens and 20-somethings with oily, acne-prone skin",
@@ -2142,6 +2310,123 @@
    "Only use the proof points listed here; they are the claims printed on the product page.",
    "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
    "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Pilgrim",
+   "title": "Korean Aloe & Kojic Acid Oil-Free Brightening Moisturizer",
+   "category": "Moisturiser",
+   "url": "https://discoverpilgrim.com/products/korean-aloe-kojic-acid-oil-free-brightening-moisturizer",
+   "price_inr": 449.0,
+   "mrp_inr": 449.0,
+   "discount_pct": 0.0,
+   "size": 100.0,
+   "size_unit": "g",
+   "price_position": "Value",
+   "ingredients": [
+    "Niacinamide",
+    "Kojic Acid",
+    "Aloe Vera"
+   ],
+   "benefits": [
+    "Brightening",
+    "Hydration",
+    "Acne & Blemishes",
+    "Oil Control",
+    "Pigmentation & Dark Spots",
+    "Barrier Repair"
+   ],
+   "free_from": [],
+   "strengths": [
+    "3% Kojic Acid",
+    "3% Niacinamide"
+   ],
+   "spf": null,
+   "hours": [],
+   "rating": null,
+   "review_count": null
+  },
+  "one_liner": "Pilgrim's ₹449 (100 g) 3% Kojic Acid moisturizer for a brighter glow, value-priced for its category.",
+  "audience": [
+   "Skincare beginners after an even, glowing look",
+   "Dry or dehydrated skin, long hours in air-conditioning",
+   "Teens and 20-somethings with oily, acne-prone skin"
+  ],
+  "creator_niches": [
+   "Skincare educators",
+   "Minimal-routine creators",
+   "Makeup artists (prep step)"
+  ],
+  "hooks": [
+   "3% Kojic Acid, every day for four weeks. Here's my honest diary.",
+   "What Niacinamide actually does, in 30 seconds."
+  ],
+  "formats": [
+   "Texture swatch with an absorption timer",
+   "Under-makeup wear test",
+   "Night routine reel"
+  ],
+  "proof_points": [
+   "3% Kojic Acid",
+   "3% Niacinamide",
+   "Aloe Vera"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page.",
+   "No treatment language ('cures acne', 'stops hair fall'); present results as personal experience.",
+   "Mention a patch test and gradual introduction, since this contains an active acid or retinoid."
+  ],
+  "written_by": "rules"
+ },
+ {
+  "product": {
+   "brand": "Beardo",
+   "title": "Beard Color for Men - Natural Black",
+   "category": "Beard & Shaving",
+   "url": "https://www.beardo.in/products/beard-color",
+   "price_inr": 399.0,
+   "mrp_inr": 450.0,
+   "discount_pct": 11.3,
+   "size": 60.0,
+   "size_unit": "ml",
+   "price_position": "Premium",
+   "ingredients": [],
+   "benefits": [],
+   "free_from": [],
+   "strengths": [],
+   "spf": null,
+   "hours": [],
+   "rating": 4.73,
+   "review_count": 59.0
+  },
+  "one_liner": "Beardo's ₹399 (60 ml) beard & shaving, premium-priced for its category.",
+  "audience": [
+   "Men building a first grooming routine",
+   "Bearded men who want a neater look"
+  ],
+  "creator_niches": [
+   "Men's grooming creators",
+   "Fitness creators",
+   "Office-wear creators"
+  ],
+  "hooks": [
+   "59 people rated this 4.7/5. I tried it to see why.",
+   "The beard & shaving I'd hand a friend who's just starting out."
+  ],
+  "formats": [
+   "Grooming routine POV",
+   "Office-ready in 5 minutes",
+   "Before/after trim"
+  ],
+  "proof_points": [
+   "Rated 4.7/5 from 59 reviews on the brand site"
+  ],
+  "guardrails": [
+   "Disclose the paid partnership upfront (#ad / #collab), as ASCI's influencer guidelines require.",
+   "Only use the proof points listed here; they are the claims printed on the product page."
   ],
   "written_by": "rules"
  }
